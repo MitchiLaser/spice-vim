@@ -23,6 +23,10 @@ Open Vim and explore the new world of possibilities that spice-vim 🌶️ has u
 
 Familiarize yourself with the pre-defined keybindings provided by spice-vim 🌶️. These carefully chosen shortcuts will enhance your productivity without disrupting your established Vim workflow. ⌨️
 
+### Terminal-emulator font
+
+Currently my recommended font for the Terminal Emulator is "Hack Nerd Font Mono" in the size 11.
+
 ## Features ✨
 
 - 🎨 **Flexibility:** Enjoy an extensive range of plugins that can be easily customized to align with your specific needs, allowing you to shape your Vim environment just the way you like it.

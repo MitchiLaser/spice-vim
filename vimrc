@@ -35,8 +35,11 @@ set ar
 " activate smarttab
 set sta
 
+" set higher maximum number of tabs
+set tabpagemax=200
+
 " set utf-8 as default encoding
-set encoding=utf-8
+set encoding=UTF-8
 
 " required by vim-which-key
 set timeout
@@ -174,6 +177,11 @@ Plug 'ludovicchabant/vim-gutentags'
 " aligned. This also works for ASCII art tables
 Plug 'dhruvasagar/vim-table-mode'
 autocmd VimEnter * silent! :TableModeEnable
+
+" Use C-A and C-X on dates
+Plug 'tpope/vim-speeddating'
+" More Calendar features
+Plug 'mattn/calendar-vim'
 
 " Markdown Preview
 Plug 'iamcco/markdown-preview.nvim', { 'do': { -> mkdp#util#install() }, 'for': ['markdown', 'vim-plug']}
@@ -443,6 +451,13 @@ imap <C-K> <Plug>(copilot-accept-line)
 " document. Turn it off with :wordy off. Jump to the next / previous word with
 " :NextWordy and :PrevWordy.
 Plug 'preservim/vim-wordy'
+
+" Vim Orgmode
+Plug 'jceb/vim-orgmode'
+
+" Support for the Quarto System
+Plug 'vim-pandoc/vim-pandoc-syntax'
+Plug 'quarto-dev/quarto-vim'
 
 
 " These plugins can be useful but they are neither installed nor configured
