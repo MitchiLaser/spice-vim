@@ -274,10 +274,6 @@ Plug 'Shougo/deoplete.nvim'
 Plug 'roxma/nvim-yarp'
 Plug 'roxma/vim-hug-neovim-rpc'
 let g:deoplete#enable_at_startup = 1
-" line below commented out because it throws an error
-"call deoplete#custom#option({'ignore_case': v:true,'smart_case': v:true,})
-" start deoplete in multithreaded mode (tried this as a fox for
-" deoplete-ternjs error messages popping up)
 "autocmd BufEnter call deoplete#custom#option('num_processes', 4)
 " complete with words from any opened file
 let g:context_filetype#same_filetypes = {}
@@ -344,15 +340,6 @@ let g:jedi#completions_enabled = 0
 " Python autocompletion for deoplete
 Plug 'deoplete-plugins/deoplete-jedi'
 let g:deoplete#sources#jedi#show_docstring = 1
-
-" TODO: currently deoplete-ternjs is not working correctly!
-" JavaScript Autocomplete
-Plug 'ternjs/tern_for_vim', { 'do' : 'npm install' }
-Plug 'carlitux/deoplete-ternjs', { 'do': 'npm install tern' }
-" Use tern_for_vim tern server
-let g:tern#command = ["tern"]
-let g:tern#arguments = ["--persistent"]
-"autocmd FileType javascript set omnifunc=javascriptcomplete#CompleteJS
 
 " All about surroundings except surround sound
 Plug 'tpope/vim-surround'

@@ -42,5 +42,5 @@ vim +PlugInstall +qall
 # and hdl-ckecker is a dependency for the vim hdl-checker plugin
 pip3 install --user pynvim hdl-checker --upgrade
 
-# tern requres an installation
-sudo npm install -g tern typescript@6
+# install ts linter for JavaScript
+sudo npm install -g typescript@6
