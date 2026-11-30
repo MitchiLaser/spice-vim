@@ -287,21 +287,19 @@ let g:python3_host_prog = 'python3'
 " Asynchronous linting engine
 Plug 'dense-analysis/ale'
 " use ale for autocompletion with deoplete in combination
-let g:ale_completion_enabled = 1
-" ale configuration
 let g:ale_completion_enabled = 0
 let g:ale_linters_explicit = 1
 let g:ale_lint_on_insert_leave = 1
 let g:ale_lint_on_save = 1
 let g:ale_virtualtext_cursor = 1
 let g:ale_linters = {
-	\'python': ['pylint', 'flake8', 'pylsp'],
-	\'rust': ['rust-analyzer', 'cargo'],
-	\'java': ['checkstyle'],
-	\ 'javascript': ['eslint'],
-	\'cpp': ['clangd', 'clangtidy'],
-	\'tex': ['texlab'],
-	\'vhdl': ['hdl-checker']
+    \ 'python': ['pylint', 'flake8', 'pylsp'],
+    \ 'rust': ['rust-analyzer', 'cargo'],
+    \ 'java': ['checkstyle'],
+    \ 'javascript': ['eslint', 'tsserver'],
+    \ 'cpp': ['clangd', 'clangtidy'],
+    \ 'tex': ['texlab'],
+    \ 'vhdl': ['hdl-checker']
 \}
 let g:ale_c_parse_compile_commands = 1
 let g:ale_fixers = {
@@ -390,8 +388,8 @@ Plug 'mhinz/vim-signify'
 
 " Ultisnip: snippet engine
 Plug 'sirver/ultisnips'
-let g:UltiSnipsExpandTrigger="<s-tab>"
-let g:UltiSnipsListSnippets="<c-tab>"
+let g:UltiSnipsExpandTrigger="<F2>"
+let g:UltiSnipsListSnippets="<F3>"
 let g:UltiSnipsJumpForwardTrigger="<s-tab>"
 let g:UltiSnipsJumpBackwardTrigger="<c-tab>"
 " ultisnips can split the window to edit the snippets

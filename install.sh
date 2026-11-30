@@ -43,4 +43,4 @@ vim +PlugInstall +qall
 pip3 install --user pynvim hdl-checker --upgrade
 
 # tern requres an installation
-npm install tern
+sudo npm install -g tern typescript@6
